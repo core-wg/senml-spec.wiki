@@ -2,8 +2,9 @@ Here is a collection of links to known open-source implementations of SenML
 
 ## Programming languages 
 * Go
-  * https://github.com/mainflux/senml
   * https://github.com/cisco/senml
+  * https://github.com/mainflux/senml
+  * https://github.com/farshidtz/senml
 * Java
   * https://github.com/eclipse/leshan/tree/master/leshan-core/src/main/java/org/eclipse/leshan/senml
   * https://github.com/team-ethernet/SenML_API
